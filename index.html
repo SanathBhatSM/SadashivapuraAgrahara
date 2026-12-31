@@ -6,12 +6,12 @@
   <title>Sadashivapura Agrahara — Digital Heritage Archive</title>
   <meta
     name="description"
-    content="An archival documentation project and verified source directory for Sadashivapura Agrahara near Araga in Thirthahalli taluk, Shivamogga district, Karnataka."
+    content="A bilingual (English & Kannada) heritage archive documenting Sadashivapura Agrahara near Araga in Thirthahalli taluk, Shivamogga district, Karnataka—its temples, maps, historical sources, and inscriptions."
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Serif+Kannada:wght@400;500;600&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Sans+Kannada:wght@400;500;600&family=Noto+Serif+Kannada:wght@400;500;600&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
@@ -20,27 +20,52 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#top" id="brand-home">
-        <span class="brand-title">Sadashivapura Agrahara</span>
-        <span class="brand-sub">Araga · Thirthahalli Archive</span>
+        <span class="brand-title" data-i18n="brandTitle">Sadashivapura Agrahara</span>
+        <span class="brand-sub" data-i18n="brandSub">Araga · Thirthahalli Archive</span>
       </a>
 
-      <button
-        type="button"
-        class="nav-toggle"
-        id="nav-toggle"
-        aria-expanded="false"
-        aria-controls="site-nav"
-      >
-        Menu
-      </button>
+      <div class="header-controls">
+        <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+          <a href="#temples" data-i18n="navTemples">Temples</a>
+          <a href="#overview" data-i18n="navOverview">Overview</a>
+          <a href="#timeline" data-i18n="navTimeline">Timeline</a>
+          <a href="#inscriptions" data-i18n="navInscriptions">Inscriptions</a>
+          <a href="#sources" data-i18n="navSources">Sources</a>
+          <a href="#field-notes" data-i18n="navNotes">Field Notes</a>
+        </nav>
 
-      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
-        <a href="#overview">Overview</a>
-        <a href="#timeline">Timeline</a>
-        <a href="#inscriptions">Inscriptions</a>
-        <a href="#sources">Sources</a>
-        <a href="#field-notes">Field Notes</a>
-      </nav>
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button
+            type="button"
+            class="lang-btn is-active"
+            data-lang="en"
+            id="lang-en"
+            aria-pressed="true"
+          >
+            EN
+          </button>
+          <button
+            type="button"
+            class="lang-btn"
+            data-lang="kn"
+            id="lang-kn"
+            aria-pressed="false"
+            lang="kn"
+          >
+            ಕನ್ನಡ
+          </button>
+        </div>
+
+        <button
+          type="button"
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          Menu
+        </button>
+      </div>
     </div>
   </header>
 
@@ -50,56 +75,218 @@
       <div class="container">
         <div class="hero-top">
           <p class="hero-kicker">
-            <span>Shivamogga District, Karnataka</span>
+            <span data-i18n="heroKicker1">Shivamogga District, Karnataka</span>
             <span class="sep" aria-hidden="true">·</span>
-            <span>Malnad Heritage Dossier</span>
+            <span data-i18n="heroKicker2">Agalabagilu · 577414</span>
             <span class="sep" aria-hidden="true">·</span>
-            <span>Living Archive</span>
+            <span data-i18n="heroKicker3">Living Archive</span>
           </p>
-          <h1>Sadashivapura Agrahara</h1>
-          <p class="hero-kannada" lang="kn">ಸದಾಶಿವಪುರ ಅಗ್ರಹಾರ · ಆರಗ · ತೀರ್ಥಹಳ್ಳಿ</p>
-          <p class="hero-lead">
-            A permanent research document and digital archive gathering verified online records,
+          <h1 data-i18n="heroTitle">Sadashivapura Agrahara</h1>
+          <p class="hero-kannada" data-i18n="heroSubtitle">ಸದಾಶಿವಪುರ ಅಗ್ರಹಾರ · ಆರಗ · ತೀರ್ಥಹಳ್ಳಿ</p>
+          <p class="hero-lead" data-i18n="heroLead">
+            A living digital heritage archive gathering temple locations, verified online records,
             epigraphic references, Keladi-era context, and ongoing field notes for Sadashivapura
             Agrahara near historic Araga.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#sources">Explore Verified Sources</a>
-            <a class="btn btn-secondary" href="docs/sadashivapura-agrahara.md">Read Markdown Dossier</a>
+            <a class="btn btn-primary" href="#temples" data-i18n="heroCtaTemples">
+              Temples &amp; Maps
+            </a>
+            <a class="btn btn-secondary" href="#sources" data-i18n="heroCtaSources">
+              Explore Verified Sources
+            </a>
           </div>
         </div>
 
         <figure class="hero-figure">
           <img
-            src="assets/images/hero-malnad-archive.jpg"
-            alt="Editorial watercolor and ink illustration of a traditional sloping-roof Malnad temple surrounded by arecanut palms and misty Western Ghats hills"
+            src="assets/images/samba-sadashiva-watercolor.jpg"
+            alt="Architectural watercolor and ink painting of Sri Samba Sadashiva Devasthana in Sadashivapura Agrahara, showing the whitewashed Mangalore-tiled mandapa with royal-blue wooden doors, rough-hewn granite front steps, low laterite compound wall, and the ancient carved stone garbhagriha with its tiered Keladi-style vimana"
             width="1600"
             height="900"
           />
           <figcaption>
-            <span>Editorial watercolor illustration — Malnad Keladi-era temple landscape.</span>
-            <span>Awaiting original field photographs from Sadashivapura Agrahara.</span>
+            <span data-i18n="heroCapLeft">
+              Sri Samba Sadashiva Devasthana — watercolor &amp; ink painting based on Google Maps
+              exterior photos and satellite layout.
+            </span>
+            <span data-i18n="heroCapRight">
+              East-facing elevation · Photo references: Sept 2021 &amp; May 2023.
+            </span>
           </figcaption>
         </figure>
 
         <dl class="meta-strip">
           <div class="meta-item">
-            <dt>Taluk &amp; Hobli</dt>
-            <dd>Thirthahalli · Araga</dd>
+            <dt data-i18n="meta1Label">Taluk &amp; Hobli</dt>
+            <dd data-i18n="meta1Val">Thirthahalli · Araga</dd>
           </div>
           <div class="meta-item">
-            <dt>District</dt>
-            <dd>Shivamogga (Shimoga)</dd>
+            <dt data-i18n="meta2Label">Locality &amp; PIN</dt>
+            <dd data-i18n="meta2Val">Agalabagilu · 577414</dd>
           </div>
           <div class="meta-item">
-            <dt>Key Historical Layers</dt>
-            <dd>Vijayanagara · Keladi Nayakas</dd>
+            <dt data-i18n="meta3Label">Key Historical Layers</dt>
+            <dd data-i18n="meta3Val">Vijayanagara · Keladi Nayakas</dd>
           </div>
           <div class="meta-item">
-            <dt>Archive Status</dt>
-            <dd>Sources Compiled · Dec 2026</dd>
+            <dt data-i18n="meta4Label">Archive Status</dt>
+            <dd data-i18n="meta4Val">Sources &amp; Maps Added · Dec 2026</dd>
           </div>
         </dl>
+      </div>
+    </section>
+
+    <!-- Temples & Maps -->
+    <section class="section" id="temples">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-label" data-i18n="templesLabel">Sacred Geography</p>
+            <h2 data-i18n="templesHeading">Temples &amp; Locations</h2>
+          </div>
+          <p class="section-intro" data-i18n="templesIntro">
+            Historic temples inside Sadashivapura Agrahara, verified from Google Maps pins,
+            uploaded photos, and satellite views near the Nadti River.
+          </p>
+        </div>
+
+        <div class="temples-grid">
+          <article class="temple-card">
+            <div class="temple-card-top">
+              <span class="panel-tag verified" data-i18n="temple1Tag">Exterior Photos &amp; Satellite Verified</span>
+              <h3 data-i18n="temple1Title">Sri Samba Sadashiva Devasthana</h3>
+              <p class="temple-native" data-i18n="temple1Sub">ಶ್ರೀ ಸಾಂಬಸದಾಶಿವ ದೇವಸ್ಥಾನ · Maps listing: Sri Sambasadashivadevaru</p>
+            </div>
+
+            <dl class="temple-facts">
+              <div>
+                <dt data-i18n="lblCoords">Coordinates</dt>
+                <dd><code>13.755241, 75.209024</code></dd>
+              </div>
+              <div>
+                <dt data-i18n="lblPlus">Plus Code &amp; PIN</dt>
+                <dd>Q645+3JR · Agalabagilu, 577414</dd>
+              </div>
+              <div>
+                <dt data-i18n="lblOrient">Orientation</dt>
+                <dd data-i18n="temple1Orient">East–West axis, facing East</dd>
+              </div>
+              <div>
+                <dt data-i18n="lblSetting">Setting</dt>
+                <dd data-i18n="temple1Setting">Nadti River flows east; tiled hall to the north</dd>
+              </div>
+            </dl>
+
+            <p class="temple-desc" data-i18n="temple1Desc">
+              Combines an older unpainted granite garbhagriha—featuring stepped adhishthana
+              mouldings, a carved north-face pranala water spout, and a tiered Keladi/Dravidian
+              vimana—with a whitewashed Mangalore clay-tiled mandapa hall distinguished by
+              royal-blue wooden doors and louvered windows. Broad rustic granite steps with carved
+              scroll balustrades climb through a low laterite compound wall from the village lane.
+            </p>
+            <p class="temple-quote" data-i18n="temple1Note">
+              Maps review note (Udaya Shastry): “ಆರಗ ಅಗ್ರಹಾರದ ಈಶ್ವರ ದೇವಸ್ಥಾನ” (Ishwara temple of Araga Agrahara).
+            </p>
+
+            <div class="temple-actions">
+              <a
+                class="btn btn-primary btn-sm"
+                href="https://maps.app.goo.gl/NsZQadvi3sMdivoV7"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="btnOpenMaps"
+              >
+                Open in Google Maps ↗
+              </a>
+              <a
+                class="btn btn-secondary btn-sm"
+                href="https://www.google.com/maps/@13.755241,75.209024,19z/data=!3m1!1e3"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="btnSatellite"
+              >
+                Satellite View ↗
+              </a>
+              <button
+                type="button"
+                class="copy-btn"
+                data-citation="13.755241, 75.209024"
+                data-i18n="btnCopyCoords"
+              >
+                Copy coords
+              </button>
+            </div>
+          </article>
+
+          <article class="temple-card">
+            <div class="temple-card-top">
+              <span class="panel-tag pending" data-i18n="temple2Tag">Exterior Photos Needed</span>
+              <h3 data-i18n="temple2Title">Sri Durgaparameshwari Devasthana</h3>
+              <p class="temple-native" data-i18n="temple2Sub">ಶ್ರೀ ದುರ್ಗಾಪರಮೇಶ್ವರಿ ದೇವಸ್ಥಾನ · ~200 m southwest</p>
+            </div>
+
+            <dl class="temple-facts">
+              <div>
+                <dt data-i18n="lblCoords">Coordinates</dt>
+                <dd><code>13.753583, 75.208093</code></dd>
+              </div>
+              <div>
+                <dt data-i18n="lblPlus">Plus Code &amp; PIN</dt>
+                <dd>Q635+C6P · Agalabagilu, 577414</dd>
+              </div>
+              <div>
+                <dt data-i18n="lblDistance">Distance</dt>
+                <dd data-i18n="temple2Dist">~200 m SW of Samba Sadashiva temple</dd>
+              </div>
+              <div>
+                <dt data-i18n="lblSetting">Setting</dt>
+                <dd data-i18n="temple2Setting">Clearing framed by arecanut &amp; forest canopy</dd>
+              </div>
+            </dl>
+
+            <p class="temple-desc" data-i18n="temple2Desc">
+              Nestled inside a quiet clearing surrounded by arecanut groves and forest trees near
+              the Nadti River. Currently only one interior photograph is available on Google Maps,
+              showing a carved rough-granite garbhagriha doorway opening onto the decorated deity
+              beneath a gilded prabhavali arch. Exterior photos remain a priority for our next field
+              visit.
+            </p>
+            <p class="temple-quote" data-i18n="temple2Note">
+              Community testimony (sarja satyodaya, 4th-gen descendant): describes the temple as
+              built by the Keladi dynasty in Sadashiva Agrahara and notes its recent renovation.
+            </p>
+
+            <div class="temple-actions">
+              <a
+                class="btn btn-primary btn-sm"
+                href="https://maps.app.goo.gl/a73vYHdJgsbau7Ze6"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="btnOpenMaps"
+              >
+                Open in Google Maps ↗
+              </a>
+              <a
+                class="btn btn-secondary btn-sm"
+                href="https://www.google.com/maps/@13.7535831,75.2080927,19z/data=!3m1!1e3"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="btnSatellite"
+              >
+                Satellite View ↗
+              </a>
+              <button
+                type="button"
+                class="copy-btn"
+                data-citation="13.7535831, 75.2080927"
+                data-i18n="btnCopyCoords"
+              >
+                Copy coords
+              </button>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -108,10 +295,10 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <p class="section-label">Research Snapshot</p>
-            <h2>What We Know — And What Awaits Proof</h2>
+            <p class="section-label" data-i18n="overviewLabel">Research Snapshot</p>
+            <h2 data-i18n="overviewHeading">What We Know — And What Awaits Proof</h2>
           </div>
-          <p class="section-intro">
+          <p class="section-intro" data-i18n="overviewIntro">
             Because very little about Sadashivapura Agrahara itself is published online, this
             archive keeps verified regional history strictly separate from oral leads that still
             need field verification.
@@ -120,21 +307,21 @@
 
         <div class="two-col">
           <article class="editorial-panel">
-            <span class="panel-tag verified">Verified in Online Sources</span>
-            <h3>Araga, Purandara Dasa &amp; Keladi Context</h3>
+            <span class="panel-tag verified" data-i18n="verifiedTag">Verified in Online Sources</span>
+            <h3 data-i18n="verifiedTitle">Araga, Purandara Dasa &amp; Keladi Context</h3>
             <ul class="clean-list">
-              <li>
+              <li data-i18n-html="verifiedLi1">
                 <strong>Araga provincial capital:</strong> Served as the Vijayanagara hill-province
                 headquarters (<em>Araga Rajya</em>), linked with Sangama governors Marappa and
                 Immadi Bukka and pepper/rice trade corridors to the Konkan–Kanara coast.
               </li>
-              <li>
+              <li data-i18n-html="verifiedLi2">
                 <strong>Purandara Dasa connection:</strong> A 2018 Kannada University committee
                 examined <em>Keshavapura / Kshemapura</em> near Araga (citing <em>Vartekeri</em>,
                 <em>Vithalana Gundi</em>, and <em>Dasana Gadde</em>). Scholarship continues to
                 debate this alongside Purandaragadh.
               </li>
-              <li>
+              <li data-i18n-html="verifiedLi3">
                 <strong>Keladi Nayaka patronage:</strong> The Keladi dynasty (1499–1763) endowed
                 agraharas, mathas, and monsoon-adapted laterite-and-granite shrines across
                 Shivamogga Malnad. Under <strong>Shivappa Nayaka</strong> (1645–1660), land
@@ -144,20 +331,20 @@
           </article>
 
           <article class="editorial-panel">
-            <span class="panel-tag pending">Awaiting Field Verification</span>
-            <h3>Local Leads Specific to Sadashivapura Agrahara</h3>
+            <span class="panel-tag pending" data-i18n="pendingTag">Awaiting Field Verification</span>
+            <h3 data-i18n="pendingTitle">Local Leads Specific to Sadashivapura Agrahara</h3>
             <ul class="clean-list">
-              <li>
-                <strong>Temples linked to Shivappa Nayaka:</strong> Village tradition associates
-                local temples with Keladi Shivappa Nayaka. Exact temple names, deities, and
-                architectural markers need on-site documentation.
+              <li data-i18n-html="pendingLi1">
+                <strong>Keladi-era temple attribution:</strong> Both village tradition and a
+                4th-generation descendant’s review link local temples to Keladi patronage (including
+                Shivappa Nayaka). Exact foundation dates and inscriptions still need verification.
               </li>
-              <li>
+              <li data-i18n-html="pendingLi2">
                 <strong>Origin of the name “Sadashivapura”:</strong> Needs confirmation from
                 inscriptions or copper plates—whether named after Lord <em>Sadashiva</em>,
                 <em>Sadasiva Nayaka / Sadasiva Raya</em>, or a specific royal grant.
               </li>
-              <li>
+              <li data-i18n-html="pendingLi3">
                 <strong>Undeciphered stone inscriptions:</strong> Local <em>shilashasanas</em>
                 have been reported but their carved text is not currently indexed on the open web.
                 See the <a href="#inscriptions">Inscriptions Register</a> below.
@@ -167,12 +354,12 @@
         </div>
 
         <aside class="notice-bar" aria-label="Place disambiguation notice">
-          <strong>Disambiguation note:</strong>
-          <span>
+          <strong data-i18n="disambigLabel">Disambiguation note:</strong>
+          <span data-i18n-html="disambigText">
             Online village directories for “Sadashivapura” in Shivamogga usually point to
             <strong>Sadashivapura in Shikarpur taluk</strong> (Census 2011 code
             <code>607766</code>), which is a <em>different</em> village from Sadashivapura Agrahara
-            near Araga in Thirthahalli taluk.
+            near Araga (Agalabagilu, 577414) in Thirthahalli taluk.
           </span>
         </aside>
       </div>
@@ -183,10 +370,10 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <p class="section-label">Chronology</p>
-            <h2>Historical Timeline of the Region</h2>
+            <p class="section-label" data-i18n="timelineLabel">Chronology</p>
+            <h2 data-i18n="timelineHeading">Historical Timeline of the Region</h2>
           </div>
-          <p class="section-intro">
+          <p class="section-intro" data-i18n="timelineIntro">
             Placing Sadashivapura Agrahara within the broader centuries of Araga and Malnad history.
           </p>
         </div>
@@ -194,82 +381,82 @@
         <ol class="timeline">
           <li class="timeline-item">
             <div class="timeline-era">
-              8th–13th c. CE
-              <small>Pre-Vijayanagara</small>
+              <span data-i18n="t1Date">8th–13th c. CE</span>
+              <small data-i18n="t1Sub">Pre-Vijayanagara</small>
             </div>
             <div class="timeline-body">
-              <h3>Shantara &amp; Hoysala Malnad</h3>
-              <p>
+              <h3 data-i18n="t1Title">Shantara &amp; Hoysala Malnad</h3>
+              <p data-i18n="t1Desc">
                 Nearby Humcha (Pomburcha) and the Thirthahalli belt—including historical
-                <em>Madhuvanka Nadu</em>—formed part of the Shantara and Hoysala spheres before
+                Madhuvanka Nadu—formed part of the Shantara and Hoysala spheres before
                 Vijayanagara consolidation.
               </p>
-              <span class="timeline-status">Documented regionally</span>
+              <span class="timeline-status" data-i18n="t1Status">Documented regionally</span>
             </div>
           </li>
 
           <li class="timeline-item">
             <div class="timeline-era">
-              14th–16th c. CE
-              <small>Vijayanagara Era</small>
+              <span data-i18n="t2Date">14th–16th c. CE</span>
+              <small data-i18n="t2Sub">Vijayanagara Era</small>
             </div>
             <div class="timeline-body">
-              <h3>Araga Rajya: Hill-Province Headquarters</h3>
-              <p>
+              <h3 data-i18n="t2Title">Araga Rajya: Hill-Province Headquarters</h3>
+              <p data-i18n="t2Desc">
                 Araga emerged as a major provincial center governed by Vijayanagara princes such as
                 Marappa and Immadi Bukka (Bukka II), anchoring trade routes linking Malnad towns
                 (Araga, Mahishi, Tirtharajapura) to coastal ports like Mangalore.
               </p>
-              <span class="timeline-status">Documented in primary sources</span>
+              <span class="timeline-status" data-i18n="t2Status">Documented in primary sources</span>
             </div>
           </li>
 
           <li class="timeline-item">
             <div class="timeline-era">
-              c. 1484–1564 CE
-              <small>Haridasa Tradition</small>
+              <span data-i18n="t3Date">c. 1484–1564 CE</span>
+              <small data-i18n="t3Sub">Haridasa Tradition</small>
             </div>
             <div class="timeline-body">
-              <h3>Purandara Dasa &amp; Keshavapura (Araga)</h3>
-              <p>
+              <h3 data-i18n="t3Title">Purandara Dasa &amp; Keshavapura (Araga)</h3>
+              <p data-i18n="t3Desc">
                 Modern Karnataka committee findings highlight Keshavapura / Kshemapura near Araga
                 as a probable birthplace of Purandara Dasa (Srinivasa Nayaka), though scholars note
                 the debate with Purandaragadh still calls for further epigraphic research.
               </p>
-              <span class="timeline-status open">Active scholarly debate</span>
+              <span class="timeline-status open" data-i18n="t3Status">Active scholarly debate</span>
             </div>
           </li>
 
           <li class="timeline-item">
             <div class="timeline-era">
-              1645–1660 CE
-              <small>Keladi Peak</small>
+              <span data-i18n="t4Date">1645–1660 CE</span>
+              <small data-i18n="t4Sub">Keladi Peak</small>
             </div>
             <div class="timeline-body">
-              <h3>Shivappa Nayaka &amp; Agrahara Patronage</h3>
-              <p>
-                Keladi reached its peak under <em>Shistina Shivappa Nayaka</em>, known for revenue
-                reforms, forts (including the Kavaledurga stronghold near Thirthahalli), and
+              <h3 data-i18n="t4Title">Shivappa Nayaka &amp; Agrahara Patronage</h3>
+              <p data-i18n="t4Desc">
+                Keladi reached its peak under Shistina Shivappa Nayaka, known for revenue reforms,
+                forts (including the Kavaledurga stronghold near Thirthahalli), and
                 religious/agrahara grants. Local tradition links Sadashivapura Agrahara’s temples
                 to this period.
               </p>
-              <span class="timeline-status open">Local temple link awaiting epigraphic proof</span>
+              <span class="timeline-status open" data-i18n="t4Status">Local temple link awaiting epigraphic proof</span>
             </div>
           </li>
 
           <li class="timeline-item">
             <div class="timeline-era">
-              2026 &amp; Ongoing
-              <small>Living Archive</small>
+              <span data-i18n="t5Date">2026 &amp; Ongoing</span>
+              <small data-i18n="t5Sub">Living Archive</small>
             </div>
             <div class="timeline-body">
-              <h3>Community Documentation &amp; Inscription Survey</h3>
-              <p>
+              <h3 data-i18n="t5Title">Community Documentation &amp; Inscription Survey</h3>
+              <p data-i18n="t5Desc">
                 Digital preservation of oral history, temple architecture, travel routes, and
-                undeciphered local stone inscriptions (<em>shilashasanas</em>) to ensure this
-                village’s record remains accessible and citable.
+                undeciphered local stone inscriptions (shilashasanas) to ensure this village’s
+                record remains accessible and citable.
               </p>
-              <span class="timeline-status">In progress</span>
+              <span class="timeline-status" data-i18n="t5Status">In progress</span>
             </div>
           </li>
         </ol>
@@ -281,10 +468,10 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <p class="section-label">Epigraphy</p>
-            <h2>Inscriptions Register <span class="kannada">(ಶಿಲಾಶಾಸನಗಳು)</span></h2>
+            <p class="section-label" data-i18n="insLabel">Epigraphy</p>
+            <h2 data-i18n="insHeading">Inscriptions Register (Shilashasanas)</h2>
           </div>
-          <p class="section-intro">
+          <p class="section-intro" data-i18n="insIntro">
             Dedicated slot for the stone inscriptions found locally whose text is not yet known or
             published online.
           </p>
@@ -294,51 +481,49 @@
           <article class="stone-card">
             <div class="stone-header">
               <span class="stone-id">SA-INS-01</span>
-              <span class="stone-state">Awaiting Photos &amp; Reading</span>
+              <span class="stone-state" data-i18n="insState">Awaiting Photos &amp; Reading</span>
             </div>
             <dl class="stone-facts">
               <div>
-                <dt>Village Location</dt>
-                <dd>Sadashivapura Agrahara (exact spot TBD)</dd>
+                <dt data-i18n="insLocLbl">Village Location</dt>
+                <dd data-i18n="insLocVal">Sadashivapura Agrahara (exact spot TBD)</dd>
               </div>
               <div>
-                <dt>Estimated Script</dt>
-                <dd>Kannada (to be confirmed)</dd>
+                <dt data-i18n="insScriptLbl">Estimated Script</dt>
+                <dd data-i18n="insScriptVal">Kannada (to be confirmed)</dd>
               </div>
               <div>
-                <dt>Primary Cross-Check</dt>
-                <dd><em>Epigraphia Carnatica</em> Vol. VIII (<code>Tl.</code>)</dd>
+                <dt data-i18n="insCheckLbl">Primary Cross-Check</dt>
+                <dd data-i18n-html="insCheckVal"><em>Epigraphia Carnatica</em> Vol. VIII (<code>Tl.</code>)</dd>
               </div>
               <div>
-                <dt>Date / Ruler Named</dt>
-                <dd>Unknown — pending transcription</dd>
+                <dt data-i18n="insDateLbl">Date / Ruler Named</dt>
+                <dd data-i18n="insDateVal">Unknown — pending transcription</dd>
               </div>
             </dl>
-            <p style="margin: 0; font-size: 0.92rem; color: var(--ink-soft);">
+            <p class="stone-note" data-i18n="insNote">
               Once photographed, this entry will store the full-context view, zoomed line-by-line
-              strips, original script transcription, English summary, and epigraphist attribution.
+              strips, original script transcription, English &amp; Kannada summaries, and
+              epigraphist attribution.
             </p>
-            <a class="inline-link" href="docs/inscriptions-log.md">
-              Open full inscription template &amp; register →
-            </a>
           </article>
 
           <aside class="photo-guide">
-            <h3>How to Photograph Unreadable Stones</h3>
+            <h3 data-i18n="guideTitle">How to Photograph Unreadable Stones</h3>
             <ol class="steps-list">
-              <li>
+              <li data-i18n-html="guide1">
                 <strong>Wait for angled sunlight:</strong> Shoot around 7:30–9:00 AM or 4:30–5:30 PM
                 so side shadows make shallow carvings crisp.
               </li>
-              <li>
+              <li data-i18n-html="guide2">
                 <strong>Leave the stone clean:</strong> Avoid applying chalk, lime, or paint, which
                 can wear down historic engravings.
               </li>
-              <li>
+              <li data-i18n-html="guide3">
                 <strong>Capture three views:</strong> One surroundings shot, one straight-on frame
                 with scale, and overlapping close-up strips from top to bottom.
               </li>
-              <li>
+              <li data-i18n-html="guide4">
                 <strong>Note GPS &amp; facing direction:</strong> Helps archaeologists cross-match
                 with published Mysore/Karnataka survey lists.
               </li>
@@ -353,10 +538,10 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <p class="section-label">Bibliography</p>
-            <h2>Verified Online Sources</h2>
+            <p class="section-label" data-i18n="srcLabel">Bibliography</p>
+            <h2 data-i18n="srcHeading">Verified Online Sources</h2>
           </div>
-          <p class="section-intro">
+          <p class="section-intro" data-i18n="srcIntro">
             Direct links to primary epigraphic volumes, gazetteers, academic papers, and reference
             archives compiled in December 2026. Filter by topic or search inside titles and tips.
           </p>
@@ -364,22 +549,22 @@
 
         <div class="source-controls">
           <div class="filter-group" role="group" aria-label="Filter sources by category">
-            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true" data-i18n="fltAll">
               All
             </button>
-            <button type="button" class="filter-btn" data-filter="epigraphy" aria-pressed="false">
+            <button type="button" class="filter-btn" data-filter="epigraphy" aria-pressed="false" data-i18n="fltEpi">
               Primary Epigraphy
             </button>
-            <button type="button" class="filter-btn" data-filter="araga" aria-pressed="false">
+            <button type="button" class="filter-btn" data-filter="araga" aria-pressed="false" data-i18n="fltAraga">
               Araga &amp; Trade
             </button>
-            <button type="button" class="filter-btn" data-filter="purandara" aria-pressed="false">
+            <button type="button" class="filter-btn" data-filter="purandara" aria-pressed="false" data-i18n="fltPur">
               Purandara Dasa
             </button>
-            <button type="button" class="filter-btn" data-filter="keladi" aria-pressed="false">
+            <button type="button" class="filter-btn" data-filter="keladi" aria-pressed="false" data-i18n="fltKeladi">
               Keladi Nayakas
             </button>
-            <button type="button" class="filter-btn" data-filter="community" aria-pressed="false">
+            <button type="button" class="filter-btn" data-filter="community" aria-pressed="false" data-i18n="fltPres">
               Preservation
             </button>
           </div>
@@ -390,6 +575,7 @@
             id="source-search"
             class="search-input"
             placeholder="Search sources (e.g. Araga, Tl., Keladi)…"
+            data-i18n-placeholder="searchPlaceholder"
             autocomplete="off"
           />
         </div>
@@ -400,15 +586,15 @@
           <article class="source-card" data-category="epigraphy" data-keywords="rice tirthahalli tl shimoga volume 8 viii sadashiva araga">
             <div>
               <div class="source-meta">
-                <span class="source-cat">Primary Epigraphy</span>
+                <span class="source-cat" data-i18n="catEpi">Primary Epigraphy</span>
                 <span>1904 · OCR Text</span>
               </div>
-              <h3>Epigraphia Carnatica, Vol. VIII — Shimoga Part II</h3>
-              <p>
+              <h3 data-i18n="s1Title">Epigraphia Carnatica, Vol. VIII — Shimoga Part II</h3>
+              <p data-i18n-html="s1Desc">
                 Highest-priority volume covering inscriptions in Tirthahalli taluk (<code>Tl.</code>)
                 with Kannada text, Roman transliteration, and English translation.
               </p>
-              <p class="source-tip">
+              <p class="source-tip" data-i18n-html="s1Tip">
                 Search inside: <code>Araga</code>, <code>Sadasivapura</code>, <code>agrahara</code>,
                 <code>Sivappa</code>
               </p>
@@ -419,6 +605,7 @@
                 href="https://archive.org/stream/epigraphiacarnat08myso/epigraphiacarnat08myso_djvu.txt"
                 target="_blank"
                 rel="noopener noreferrer"
+                data-i18n="lnkOpenText"
               >
                 Open Archive Text ↗
               </a>
@@ -426,6 +613,7 @@
                 type="button"
                 class="copy-btn"
                 data-citation="B. Lewis Rice, Epigraphia Carnatica, Vol. VIII: Inscriptions in the Shimoga District (Part II), 1904. https://archive.org/stream/epigraphiacarnat08myso/epigraphiacarnat08myso_djvu.txt"
+                data-i18n="btnCopyCite"
               >
                 Copy citation
               </button>
@@ -435,11 +623,11 @@
           <article class="source-card" data-category="epigraphy" data-keywords="rice shimoga volume 8 viii scan facsimile kannada">
             <div>
               <div class="source-meta">
-                <span class="source-cat">Primary Epigraphy</span>
+                <span class="source-cat" data-i18n="catEpi">Primary Epigraphy</span>
                 <span>1904 · Scanned Book</span>
               </div>
-              <h3>Epigraphia Carnatica, Vol. VIII — Page Scans</h3>
-              <p>
+              <h3 data-i18n="s2Title">Epigraphia Carnatica, Vol. VIII — Page Scans</h3>
+              <p data-i18n="s2Desc">
                 Visual scan edition useful for checking exact Kannada spellings and diacritics
                 whenever automated OCR text is garbled.
               </p>
@@ -450,6 +638,7 @@
                 href="https://archive.org/details/tdl.46968-epigraphia-carnatica-inscriptions-in-the-shimoga-district-vol-viii-par"
                 target="_blank"
                 rel="noopener noreferrer"
+                data-i18n="lnkViewScans"
               >
                 View Scans ↗
               </a>
@@ -457,6 +646,7 @@
                 type="button"
                 class="copy-btn"
                 data-citation="Epigraphia Carnatica: Inscriptions in the Shimoga District, Vol. VIII, Part II (Internet Archive scan). https://archive.org/details/tdl.46968-epigraphia-carnatica-inscriptions-in-the-shimoga-district-vol-viii-par"
+                data-i18n="btnCopyCite"
               >
                 Copy citation
               </button>
@@ -466,11 +656,11 @@
           <article class="source-card" data-category="epigraphy" data-keywords="rice shimoga volume 7 vii part i supplementary 1970">
             <div>
               <div class="source-meta">
-                <span class="source-cat">Primary Epigraphy</span>
+                <span class="source-cat" data-i18n="catEpi">Primary Epigraphy</span>
                 <span>1902–1977 · Index</span>
               </div>
-              <h3>Epigraphia Carnatica Vol. VII &amp; Digital Scan Index</h3>
-              <p>
+              <h3 data-i18n="s3Title">Epigraphia Carnatica Vol. VII &amp; Digital Scan Index</h3>
+              <p data-i18n="s3Desc">
                 Shimoga Part I full text plus an organized directory pointing to all 20 digitized
                 volumes—including the 1970 Shimoga Supplementary volume.
               </p>
@@ -481,6 +671,7 @@
                 href="https://shijualex.in/1894-1977-epigraphia-carnatica/"
                 target="_blank"
                 rel="noopener noreferrer"
+                data-i18n="lnkBrowseIdx"
               >
                 Browse Index ↗
               </a>
@@ -488,6 +679,7 @@
                 type="button"
                 class="copy-btn"
                 data-citation="Epigraphia Carnatica (1894–1977) Digitized Volumes Index. https://shijualex.in/1894-1977-epigraphia-carnatica/"
+                data-i18n="btnCopyCite"
               >
                 Copy citation
               </button>
@@ -497,11 +689,11 @@
           <article class="source-card" data-category="epigraphy" data-keywords="gazetteer shimoga 1975 official pdf history araga tirthahalli">
             <div>
               <div class="source-meta">
-                <span class="source-cat">Primary Epigraphy</span>
+                <span class="source-cat" data-i18n="catEpi">Primary Epigraphy</span>
                 <span>1975 · Official PDF</span>
               </div>
-              <h3>Karnataka State Gazetteer — Shimoga District</h3>
-              <p>
+              <h3 data-i18n="s4Title">Karnataka State Gazetteer — Shimoga District</h3>
+              <p data-i18n="s4Desc">
                 Comprehensive official district history covering the Kadambas, Hoysalas,
                 Vijayanagara Araga province, Keladi Nayakas, and Tirthahalli taluk.
               </p>
@@ -512,6 +704,7 @@
                 href="https://wgbis.ces.iisc.ac.in/biodiversity/sahyadri_enews/newsletter/issue43/bibliography/Shimoga_1975_Gazeteer.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
+                data-i18n="lnkOpenPdf"
               >
                 Open PDF (IISc) ↗
               </a>
@@ -519,6 +712,7 @@
                 type="button"
                 class="copy-btn"
                 data-citation="Karnataka State Gazetteer: Shimoga District (1975). https://wgbis.ces.iisc.ac.in/biodiversity/sahyadri_enews/newsletter/issue43/bibliography/Shimoga_1975_Gazeteer.pdf"
+                data-i18n="btnCopyCite"
               >
                 Copy citation
               </button>
@@ -528,11 +722,11 @@
           <article class="source-card" data-category="epigraphy" data-keywords="mysore archaeological department annual report 1917 1919">
             <div>
               <div class="source-meta">
-                <span class="source-cat">Primary Epigraphy</span>
+                <span class="source-cat" data-i18n="catEpi">Primary Epigraphy</span>
                 <span>1917–1919 · Report</span>
               </div>
-              <h3>Annual Report — Mysore Archaeological Department</h3>
-              <p>
+              <h3 data-i18n="s5Title">Annual Report — Mysore Archaeological Department</h3>
+              <p data-i18n="s5Desc">
                 Supplementary fieldwork records cataloging monuments and inscriptions discovered
                 after B. Lewis Rice’s initial volumes.
               </p>
@@ -543,6 +737,7 @@
                 href="https://archive.org/stream/in.ernet.dli.2015.536421/2015.536421.annual-report_djvu.txt"
                 target="_blank"
                 rel="noopener noreferrer"
+                data-i18n="lnkOpenReport"
               >
                 Open Report Text ↗
               </a>
@@ -550,6 +745,7 @@
                 type="button"
                 class="copy-btn"
                 data-citation="Annual Report of the Mysore Archaeological Department for the Year 1917 to 1919. https://archive.org/stream/in.ernet.dli.2015.536421/2015.536421.annual-report_djvu.txt"
+                data-i18n="btnCopyCite"
               >
                 Copy citation
               </button>
@@ -559,11 +755,11 @@
           <article class="source-card" data-category="araga" data-keywords="madhuvanka nadu marappa sangama shantara hoysala sunkam govardhan">
             <div>
               <div class="source-meta">
-                <span class="source-cat">Araga &amp; Trade</span>
+                <span class="source-cat" data-i18n="catAraga">Araga &amp; Trade</span>
                 <span>2014 · Study</span>
               </div>
-              <h3>Madhuvanka Nadu during Vijayanagara Period</h3>
-              <p>
+              <h3 data-i18n="s6Title">Madhuvanka Nadu during Vijayanagara Period</h3>
+              <p data-i18n="s6Desc">
                 Sunkam Govardhan’s study of the historic Araga region under Sangama prince Marappa,
                 citing regional inscriptions and listing villages around Thirthahalli taluk.
               </p>
@@ -574,6 +770,7 @@
                 href="https://karnatakaitihasaacademy.org/madhuvanka-nadu-during-vijayanagara-period/"
                 target="_blank"
                 rel="noopener noreferrer"
+                data-i18n="lnkReadStudy"
               >
                 Read Study ↗
               </a>
@@ -581,6 +778,7 @@
                 type="button"
                 class="copy-btn"
                 data-citation="Sunkam Govardhan, 'Madhuvanka Nadu during Vijayanagara Period,' Karnataka Itihasa Academy (2014). https://karnatakaitihasaacademy.org/madhuvanka-nadu-during-vijayanagara-period/"
+                data-i18n="btnCopyCite"
               >
                 Copy citation
               </button>
@@ -590,11 +788,11 @@
           <article class="source-card" data-category="araga" data-keywords="trade ports malenadu mahishi tirtharajapura pepper rice vijayanagara">
             <div>
               <div class="source-meta">
-                <span class="source-cat">Araga &amp; Trade</span>
+                <span class="source-cat" data-i18n="catAraga">Araga &amp; Trade</span>
                 <span>Research Paper · PDF</span>
               </div>
-              <h3>West Coast &amp; Malenadu Trade During Vijayanagara</h3>
-              <p>
+              <h3 data-i18n="s7Title">West Coast &amp; Malenadu Trade During Vijayanagara</h3>
+              <p data-i18n="s7Desc">
                 Documents Araga as the provincial headquarters of the hill province, connected via
                 Mahishi and Tirtharajapura (Thirthahalli) to west-coast ports like Mangalore.
               </p>
@@ -605,6 +803,7 @@
                 href="https://www.ijnrd.org/papers/IJNRD1712020.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
+                data-i18n="lnkOpenPaper"
               >
                 Open Paper PDF ↗
               </a>
@@ -612,6 +811,7 @@
                 type="button"
                 class="copy-btn"
                 data-citation="Overseas Trade Links with the West Coast and Malenadu during the Vijayanagara Period, IJNRD. https://www.ijnrd.org/papers/IJNRD1712020.pdf"
+                data-i18n="btnCopyCite"
               >
                 Copy citation
               </button>
@@ -621,12 +821,12 @@
           <article class="source-card" data-category="araga" data-keywords="dana thesis agrahara grants endowment vijayanagara 1336 1646">
             <div>
               <div class="source-meta">
-                <span class="source-cat">Araga &amp; Trade</span>
+                <span class="source-cat" data-i18n="catAraga">Araga &amp; Trade</span>
                 <span>PhD Thesis · Text</span>
               </div>
-              <h3>Dana in the History of Karnataka (1336–1646 CE)</h3>
-              <p>
-                Detailed study of royal land, temple, and agrahara endowments (<em>dana</em>) across
+              <h3 data-i18n="s8Title">Dana in the History of Karnataka (1336–1646 CE)</h3>
+              <p data-i18n="s8Desc">
+                Detailed study of royal land, temple, and agrahara endowments (dana) across
                 Vijayanagara Karnataka—key context for how agraharas were established and named.
               </p>
             </div>
@@ -636,6 +836,7 @@
                 href="https://archive.org/stream/shdgnga.10603-73279danainthehistoryofkarnatakawithspecialreferencetovijayanagaraperiod13361646ad/Dana%20in%20the%20history%20of%20Karnataka%20with%20special%20reference%20to%20Vijayanagara%20Period%201336%201646%20A%20D_djvu.txt"
                 target="_blank"
                 rel="noopener noreferrer"
+                data-i18n="lnkOpenThesis"
               >
                 Open Thesis Text ↗
               </a>
@@ -643,6 +844,7 @@
                 type="button"
                 class="copy-btn"
                 data-citation="Dana in the History of Karnataka with Special Reference to Vijayanagara Period (1336–1646 A.D.), Shodhganga / Internet Archive."
+                data-i18n="btnCopyCite"
               >
                 Copy citation
               </button>
@@ -652,13 +854,13 @@
           <article class="source-card" data-category="purandara" data-keywords="the hindu keshavapura kshemapura vartekeri vithalana gundi dasana gadde">
             <div>
               <div class="source-meta">
-                <span class="source-cat">Purandara Dasa</span>
+                <span class="source-cat" data-i18n="catPur">Purandara Dasa</span>
                 <span>Jan 2018 · Report</span>
               </div>
-              <h3>Was Purandara Dasa born in a Malnad village?</h3>
-              <p>
-                Reports Kannada University committee clues in Araga hobli—<em>Vartekeri</em>,
-                <em>Vithalana Gundi</em>, and <em>Dasana Gadde</em>—while urging deeper research.
+              <h3 data-i18n="s9Title">Was Purandara Dasa born in a Malnad village?</h3>
+              <p data-i18n="s9Desc">
+                Reports Kannada University committee clues in Araga hobli—Vartekeri, Vithalana
+                Gundi, and Dasana Gadde—while urging deeper research.
               </p>
             </div>
             <div class="source-footer">
@@ -667,6 +869,7 @@
                 href="https://www.thehindu.com/news/national/karnataka/was-purandara-dasa-born-in-a-malnad-village/article22445388.ece"
                 target="_blank"
                 rel="noopener noreferrer"
+                data-i18n="lnkReadHindu"
               >
                 Read The Hindu ↗
               </a>
@@ -674,6 +877,7 @@
                 type="button"
                 class="copy-btn"
                 data-citation="'Was Purandara Dasa born in a Malnad village?', The Hindu, 16 January 2018. https://www.thehindu.com/news/national/karnataka/was-purandara-dasa-born-in-a-malnad-village/article22445388.ece"
+                data-i18n="btnCopyCite"
               >
                 Copy citation
               </button>
@@ -683,11 +887,11 @@
           <article class="source-card" data-category="purandara" data-keywords="haridasa devarnama kalasudha purandaragadh kannada wikipedia">
             <div>
               <div class="source-meta">
-                <span class="source-cat">Purandara Dasa</span>
+                <span class="source-cat" data-i18n="catPur">Purandara Dasa</span>
                 <span>Essay &amp; Kannada</span>
               </div>
-              <h3>Haridasa Tradition &amp; Birthplace Debate</h3>
-              <p>
+              <h3 data-i18n="s10Title">Haridasa Tradition &amp; Birthplace Debate</h3>
+              <p data-i18n="s10Desc">
                 Clear summary of Purandara Dasa’s musical legacy alongside the scholarly discussion
                 comparing Araga/Kshemapura with Purandaragadh near Pune.
               </p>
@@ -698,6 +902,7 @@
                 href="https://kalasudha.com/en-int/vocal/carnatic-classical/devarnama"
                 target="_blank"
                 rel="noopener noreferrer"
+                data-i18n="lnkReadEssay"
               >
                 Read Essay ↗
               </a>
@@ -707,6 +912,7 @@
                 href="https://kn.wikipedia.org/wiki/%E0%B2%AA%E0%B3%81%E0%B2%B0%E0%B2%82%E0%B2%A6%E0%B2%B0%E0%B2%A6%E0%B2%BE%E0%B2%B8"
                 target="_blank"
                 rel="noopener noreferrer"
+                data-i18n="lnkKnWiki"
               >
                 Kannada Wiki ↗
               </a>
@@ -716,11 +922,11 @@
           <article class="source-card" data-category="keladi" data-keywords="keladi museum kuvempu university palm leaf copper plates manuscripts">
             <div>
               <div class="source-meta">
-                <span class="source-cat">Keladi Nayakas</span>
+                <span class="source-cat" data-i18n="catKeladi">Keladi Nayakas</span>
                 <span>University Archive</span>
               </div>
-              <h3>Keladi Museum &amp; Research Centre</h3>
-              <p>
+              <h3 data-i18n="s11Title">Keladi Museum &amp; Research Centre</h3>
+              <p data-i18n="s11Desc">
                 Run by Kuvempu University; preserves ~3,000 palm-leaf manuscripts, copper-plate
                 agrahara grants, and Keladi-era documents. Top offline contact for local records.
               </p>
@@ -731,6 +937,7 @@
                 href="http://www.kuvempu.ac.in/eng/museum.php"
                 target="_blank"
                 rel="noopener noreferrer"
+                data-i18n="lnkVisitPage"
               >
                 Visit Page ↗
               </a>
@@ -738,6 +945,7 @@
                 type="button"
                 class="copy-btn"
                 data-citation="Keladi Museum and Research Centre, Kuvempu University. http://www.kuvempu.ac.in/eng/museum.php"
+                data-i18n="btnCopyCite"
               >
                 Copy citation
               </button>
@@ -747,13 +955,13 @@
           <article class="source-card" data-category="keladi" data-keywords="shivappa nayaka shistu ikkeri bednore sadasiva coin pagoda ramachandrapura">
             <div>
               <div class="source-meta">
-                <span class="source-cat">Keladi Nayakas</span>
+                <span class="source-cat" data-i18n="catKeladi">Keladi Nayakas</span>
                 <span>Overview &amp; Coinage</span>
               </div>
-              <h3>Shivappa Nayaka, Sadasiva Legend &amp; Dynasty Context</h3>
-              <p>
-                Covers Shivappa Nayaka (1645–1660), <em>Shistu</em> revenue reforms, Keladi temple
-                architecture, and gold pagodas bearing the Nagari legend <em>Sri Sadasiva</em>.
+              <h3 data-i18n="s12Title">Shivappa Nayaka, Sadasiva Legend &amp; Dynasty Context</h3>
+              <p data-i18n="s12Desc">
+                Covers Shivappa Nayaka (1645–1660), Shistu revenue reforms, Keladi temple
+                architecture, and gold pagodas bearing the Nagari legend Sri Sadasiva.
               </p>
             </div>
             <div class="source-footer">
@@ -762,6 +970,7 @@
                 href="https://en.wikipedia.org/wiki/Shivappa_Nayaka"
                 target="_blank"
                 rel="noopener noreferrer"
+                data-i18n="lnkWiki"
               >
                 Wikipedia ↗
               </a>
@@ -771,6 +980,7 @@
                 href="https://www.mintageworld.com/media/detail/11529-nayakas-of-keladi/"
                 target="_blank"
                 rel="noopener noreferrer"
+                data-i18n="lnkCoins"
               >
                 Keladi Coins ↗
               </a>
@@ -780,11 +990,11 @@
           <article class="source-card" data-category="keladi" data-keywords="ramachandrapura agrahara mutt laterite granite malnad architecture">
             <div>
               <div class="source-meta">
-                <span class="source-cat">Keladi Nayakas</span>
+                <span class="source-cat" data-i18n="catKeladi">Keladi Nayakas</span>
                 <span>Regional Parallel</span>
               </div>
-              <h3>Keladi Agrahara &amp; Malnad Architecture Parallel</h3>
-              <p>
+              <h3 data-i18n="s13Title">Keladi Agrahara &amp; Malnad Architecture Parallel</h3>
+              <p data-i18n="s13Desc">
                 Documents how Keladi rulers endowed nearby Malnad agraharas with arecanut/paddy
                 lands and adapted granite bases with sloped roofs for Western Ghats monsoons.
               </p>
@@ -795,6 +1005,7 @@
                 href="https://en.wikipedia.org/wiki/Ramachandrapura_Mutt"
                 target="_blank"
                 rel="noopener noreferrer"
+                data-i18n="lnkReadRef"
               >
                 Read Reference ↗
               </a>
@@ -802,6 +1013,7 @@
                 type="button"
                 class="copy-btn"
                 data-citation="Ramachandrapura Matha (Malnad Keladi architectural and agrahara patronage context), Wikipedia. https://en.wikipedia.org/wiki/Ramachandrapura_Mutt"
+                data-i18n="btnCopyCite"
               >
                 Copy citation
               </button>
@@ -811,11 +1023,11 @@
           <article class="source-card" data-category="community" data-keywords="mythic society inscriptions 3d scanning shilashasana karnataka itihasa academy">
             <div>
               <div class="source-meta">
-                <span class="source-cat">Preservation</span>
+                <span class="source-cat" data-i18n="catPres">Preservation</span>
                 <span>Epigraphy Network</span>
               </div>
-              <h3>Mythic Society — Inscriptions Conservation Project</h3>
-              <p>
+              <h3 data-i18n="s14Title">Mythic Society — Inscriptions Conservation Project</h3>
+              <p data-i18n="s14Desc">
                 A model citizen-epigraphy initiative digitally conserving Karnataka’s stone
                 inscriptions—a valuable community reference when deciphering unknown stones.
               </p>
@@ -826,6 +1038,7 @@
                 href="https://mythicsociety.org/inscription"
                 target="_blank"
                 rel="noopener noreferrer"
+                data-i18n="lnkExploreProj"
               >
                 Explore Project ↗
               </a>
@@ -833,6 +1046,7 @@
                 type="button"
                 class="copy-btn"
                 data-citation="The Mythic Society — Inscriptions 3D Digital Conservation Project. https://mythicsociety.org/inscription"
+                data-i18n="btnCopyCite"
               >
                 Copy citation
               </button>
@@ -840,7 +1054,7 @@
           </article>
         </div>
 
-        <div class="empty-state" id="sources-empty">
+        <div class="empty-state" id="sources-empty" data-i18n="emptySources">
           No sources match that filter or search term. Try clearing the search box.
         </div>
       </div>
@@ -851,10 +1065,10 @@
       <div class="container">
         <div class="section-header">
           <div>
-            <p class="section-label">Dispatches &amp; Growth</p>
-            <h2>Field Notes &amp; Upcoming Places</h2>
+            <p class="section-label" data-i18n="notesLabel">Dispatches &amp; Growth</p>
+            <h2 data-i18n="notesHeading">Field Notes &amp; Upcoming Places</h2>
           </div>
-          <p class="section-intro">
+          <p class="section-intro" data-i18n="notesIntro">
             Short dated updates today, with room for long-form travel blogs and nearby Malnad
             heritage pages as this archive expands.
           </p>
@@ -862,36 +1076,33 @@
 
         <div class="dispatch-list">
           <article class="dispatch-card">
-            <p class="dispatch-date">2026-12-31 · Archive Launch</p>
-            <h3>Initial Online Research Compiled</h3>
-            <p>
-              Set up the repository with Sadashivapura Agrahara as the main page and cataloged
-              verified primary epigraphic archives, the 1975 Shimoga Gazetteer, Araga province
-              studies, Purandara Dasa references, and Keladi Nayaka context.
+            <p class="dispatch-date" data-i18n="d2Date">2026-12-31 · Temples &amp; Language Update</p>
+            <h3 data-i18n="d2Title">Added Temple Maps, Watercolor Painting &amp; Kannada Mode</h3>
+            <p data-i18n="d2Body1">
+              Verified Google Maps locations and satellite context for Sri Samba Sadashiva
+              Devasthana (13.755241, 75.209024) and Sri Durgaparameshwari Devasthana (13.753583,
+              75.208093) in Agalabagilu (577414). Added a faithful watercolor painting of Sri Samba
+              Sadashiva Devasthana and a full English / ಕನ್ನಡ switcher.
             </p>
-            <p style="margin-bottom: 0;">
-              <strong>Next on-ground checklist:</strong> photograph local temples and stone
-              inscriptions in slanted morning light, log exact GPS pins, record oral histories from
-              elders, and note road/seasonal access from Thirthahalli and Araga.
+            <p style="margin-bottom: 0;" data-i18n-html="d2Body2">
+              <strong>Next field checklist:</strong> photograph the exterior of Sri
+              Durgaparameshwari Devasthana, capture local stone inscriptions in angled morning
+              light, and speak with village elders about family histories and copper plates.
             </p>
-            <a class="inline-link" href="docs/field-notes-and-travel-updates.md">
-              Open field notes &amp; update log →
-            </a>
           </article>
 
           <aside class="places-panel">
-            <h3>Expanding This Atlas</h3>
-            <p>
-              Sadashivapura Agrahara stays the centerpiece for now. Future pages planned under
-              <code>places/</code>:
+            <h3 data-i18n="placesTitle">Expanding This Atlas</h3>
+            <p data-i18n="placesIntro">
+              Sadashivapura Agrahara stays the centerpiece for now. Nearby Malnad heritage places
+              planned next:
             </p>
             <ul class="places-list">
-              <li>Araga <span lang="kn">ಆರಗ</span></li>
-              <li>Keshavapura / Kshemapura <span>Planned</span></li>
-              <li>Kavaledurga Fort <span>Planned</span></li>
-              <li>Ambutheertha <span>Planned</span></li>
+              <li><strong data-i18n="pl1">Araga</strong> <span data-i18n="plPlanned">Planned</span></li>
+              <li><strong data-i18n="pl2">Keshavapura / Kshemapura</strong> <span data-i18n="plPlanned">Planned</span></li>
+              <li><strong data-i18n="pl3">Kavaledurga Fort</strong> <span data-i18n="plPlanned">Planned</span></li>
+              <li><strong data-i18n="pl4">Ambutheertha</strong> <span data-i18n="plPlanned">Planned</span></li>
             </ul>
-            <a class="inline-link" href="places/README.md">View places folder →</a>
           </aside>
         </div>
       </div>
@@ -901,17 +1112,18 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        <p class="footer-title">Sadashivapura Agrahara Archive</p>
-        <p style="margin: 0;">
-          Plain static files &amp; Markdown dossiers — built with relative links for effortless
-          hosting on GitHub Pages or any custom domain.
+        <p class="footer-title" data-i18n="footerTitle">Sadashivapura Agrahara Archive</p>
+        <p style="margin: 0;" data-i18n="footerSub">
+          Digital heritage archive for Sadashivapura Agrahara, Agalabagilu (Araga), Thirthahalli,
+          Shivamogga.
         </p>
       </div>
       <div class="footer-links">
-        <a href="docs/sadashivapura-agrahara.md">Dossier</a>
-        <a href="docs/sources-and-references.md">Full Bibliography</a>
-        <a href="docs/inscriptions-log.md">Inscriptions Log</a>
-        <a href="README.md">Repository Guide</a>
+        <a href="#temples" data-i18n="navTemples">Temples</a>
+        <a href="#timeline" data-i18n="navTimeline">Timeline</a>
+        <a href="#inscriptions" data-i18n="navInscriptions">Inscriptions</a>
+        <a href="#sources" data-i18n="navSources">Sources</a>
+        <a href="https://github.com/SanathBhatSM/SadashivapuraAgrahara" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
       </div>
     </div>
   </footer>

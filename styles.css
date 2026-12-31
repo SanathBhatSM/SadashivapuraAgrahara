@@ -20,10 +20,29 @@
   --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --font-kannada: "Noto Serif Kannada", "Newsreader", serif;
+  --font-kannada-sans: "Noto Sans Kannada", "Inter", sans-serif;
 
   --container: 1120px;
   --radius: 4px;
   --transition: 220ms ease;
+}
+
+html[lang="kn"] body {
+  font-family: var(--font-kannada-sans);
+  line-height: 1.78;
+}
+
+html[lang="kn"] h1,
+html[lang="kn"] h2,
+html[lang="kn"] h3,
+html[lang="kn"] .brand-title,
+html[lang="kn"] .meta-item dd,
+html[lang="kn"] .timeline-era,
+html[lang="kn"] .stone-id,
+html[lang="kn"] .footer-title {
+  font-family: var(--font-kannada);
+  letter-spacing: 0;
+  line-height: 1.32;
 }
 
 *,
@@ -108,8 +127,56 @@ input:focus-visible {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1.5rem;
+  gap: 1.25rem;
   min-height: 68px;
+}
+
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 1.15rem;
+}
+
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--rule-strong);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--surface);
+  flex-shrink: 0;
+}
+
+.lang-btn {
+  border: 0;
+  background: transparent;
+  color: var(--ink-soft);
+  padding: 0.34rem 0.65rem;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background var(--transition), color var(--transition);
+  line-height: 1.2;
+}
+
+.lang-btn[data-lang="kn"] {
+  font-family: var(--font-kannada-sans);
+  font-weight: 500;
+}
+
+.lang-btn + .lang-btn {
+  border-left: 1px solid var(--rule);
+}
+
+.lang-btn:hover {
+  color: var(--ink);
+  background: var(--surface-alt);
+}
+
+.lang-btn.is-active {
+  background: var(--ink);
+  color: var(--surface);
 }
 
 .brand {
@@ -141,7 +208,7 @@ input:focus-visible {
 .site-nav {
   display: flex;
   align-items: center;
-  gap: 1.75rem;
+  gap: 1.5rem;
 }
 
 .site-nav a {
@@ -180,7 +247,7 @@ input:focus-visible {
   background: transparent;
   border: 1px solid var(--rule-strong);
   border-radius: var(--radius);
-  padding: 0.45rem 0.65rem;
+  padding: 0.42rem 0.65rem;
   font-family: var(--font-sans);
   font-size: 0.82rem;
   font-weight: 500;
@@ -930,6 +997,112 @@ input:focus-visible {
 }
 
 /* ==========================================================================
+   Temples & Locations
+   ========================================================================== */
+
+.temples-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.75rem;
+}
+
+.temple-card {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+  transition: border-color var(--transition), transform var(--transition);
+}
+
+.temple-card:hover {
+  border-color: var(--rule-strong);
+  transform: translateY(-2px);
+}
+
+.temple-card-top h3 {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 500;
+  line-height: 1.25;
+  margin: 0 0 0.3rem;
+}
+
+.temple-native {
+  margin: 0;
+  font-size: 0.86rem;
+  color: var(--olive);
+  font-family: var(--font-kannada-sans);
+}
+
+.temple-facts {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem 1.25rem;
+  margin: 0;
+  padding: 1rem 0;
+  border-top: 1px solid var(--rule);
+  border-bottom: 1px solid var(--rule);
+}
+
+.temple-facts dt {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ink-muted);
+}
+
+.temple-facts dd {
+  margin: 0.18rem 0 0;
+  font-size: 0.89rem;
+  color: var(--ink);
+}
+
+.temple-facts code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.82rem;
+  background: var(--surface-alt);
+  padding: 0.12rem 0.32rem;
+  border-radius: 2px;
+}
+
+.temple-desc {
+  margin: 0;
+  font-size: 0.93rem;
+  color: var(--ink-soft);
+}
+
+.temple-quote {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+  padding-left: 0.85rem;
+  border-left: 2px solid var(--rule-strong);
+  font-style: italic;
+}
+
+.temple-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  margin-top: auto;
+  padding-top: 0.35rem;
+}
+
+.btn-sm {
+  padding: 0.5rem 0.9rem;
+  font-size: 0.82rem;
+}
+
+.stone-note {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+}
+
+/* ==========================================================================
    Responsive
    ========================================================================== */
 
@@ -939,6 +1112,7 @@ input:focus-visible {
   }
 
   .two-col,
+  .temples-grid,
   .sources-grid,
   .inscription-grid,
   .dispatch-list {

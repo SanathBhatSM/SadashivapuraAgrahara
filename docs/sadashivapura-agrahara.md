@@ -1,14 +1,23 @@
 # Sadashivapura Agrahara — Historical Dossier
 
-> **Location:** Near Araga (*ಆರಗ*), Thirthahalli Taluk, Shivamogga (Shimoga) District, Karnataka, India (Malnad region)  
-> **Status:** Living research archive — initial online source compilation completed  
+> **Location:** Agalabagilu (`577414`), near Araga (*ಆರಗ*), Thirthahalli Taluk, Shivamogga (Shimoga) District, Karnataka, India (Malnad region)  
+> **Status:** Living research archive — online sources & Google Maps temple surveys added  
 > **Last Updated:** December 2026
 
 ---
 
 ## 1. Purpose of This Dossier
 
-Very little dedicated information about **Sadashivapura Agrahara** (*ಸದಾಶಿವಪುರ ಅಗ್ರಹಾರ*) is currently published on the open web. This dossier gathers **verified historical context** from the Araga–Thirthahalli region and clearly tracks **local traditions, temples, and stone inscriptions (*shilashasanas*)** that still need direct archival lookup or on-ground field documentation.
+Very little dedicated information about **Sadashivapura Agrahara** (*ಸದಾಶಿವಪುರ ಅಗ್ರಹಾರ*) is currently published on the open web. This dossier gathers **verified historical context** from the Araga–Thirthahalli region, **verified temple locations/photos from Google Maps**, and tracks **local traditions and stone inscriptions (*shilashasanas*)** that still need direct archival lookup or on-ground field documentation.
+
+---
+
+## 1A. Verified Temples in Sadashivapura Agrahara (Google Maps)
+
+| Temple | Coordinates | Plus Code & Address | Key Observations |
+| --- | --- | --- | --- |
+| **Sri Samba Sadashiva Devasthana** *(Maps: Sri Sambasadashivadevaru / ಶ್ರೀ ಸಾಂಬಸದಾಶಿವದೇವರು)* | `13.755241, 75.209024` | `Q645+3JR`, Agalabagilu, Karnataka `577414` · [Maps link](https://maps.app.goo.gl/NsZQadvi3sMdivoV7) | East–West axis, facing East. Ancient unpainted granite *garbhagriha* (stepped *adhishthana*, north-face *pranala*, tiered Keladi/Dravidian *vimana*) joined to a whitewashed Mangalore clay-tiled *mandapa* with royal-blue wooden doors/louvers. Rustic granite front steps with scroll balustrades climb through a low laterite compound wall. Nadti River flows east; long tiled hall stands north. Maps review notes *"ಆರಗ ಅಗ್ರಹಾರದ ಈಶ್ವರ ದೇವಸ್ಥಾನ"*. |
+| **Sri Durgaparameshwari Devasthana** *(Maps: Sri Dhurgaparameswai Temple / ಶ್ರೀ ದುರ್ಗಾ ಪರಮೇಶ್ವರಿ ದೇವಸ್ಥಾನ)* | `13.7535831, 75.2080927` | `Q635+C6P`, Agalabagilu, Karnataka `577414` · [Maps link](https://maps.app.goo.gl/a73vYHdJgsbau7Ze6) | ~200 m southwest of Sri Samba Sadashiva Devasthana in a clearing framed by arecanut and forest canopy. Interior photo shows a carved rough-granite *garbhagriha* doorway and gilded *prabhavali*. 4th-generation descendant (*sarja satyodaya*) describes it as built by the Keladi dynasty in Sadashiva Agrahara and recently renovated. Exterior photos needed on next visit. |
 
 ---
 
@@ -17,7 +26,7 @@ Very little dedicated information about **Sadashivapura Agrahara** (*ಸದಾ�
 When searching online for *"Sadashivapura"* in Shivamogga district, almost all automated directories and Census portals return a **different village**:
 
 - **Sadashivapura, Shikarpur Taluk** — Census of India 2011 village code `607766` (population 395, 82 households). **Not** this village.
-- **Sadashivapura Agrahara, near Araga, Thirthahalli Taluk** — located in the historic **Araga hobli / Malnad** belt north of Thirthahalli town.
+- **Sadashivapura Agrahara, near Araga, Thirthahalli Taluk** — located in the historic **Araga hobli / Agalabagilu (`577414`)** Malnad belt near the Nadti River.
 
 Future researchers and contributors should verify the taluk (`Thirthahalli`), hobli (`Araga`), and PIN/revenue records before citing demographic or map entries.
 
