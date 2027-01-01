@@ -4,18 +4,22 @@
    ========================================================================== */
 
 :root {
-  --bg: #f6f1e8;
-  --surface: #fcf9f3;
-  --surface-alt: #efe8db;
-  --ink: #1e231e;
-  --ink-soft: #464e44;
-  --ink-muted: #687064;
-  --terracotta: #964830;
-  --terracotta-soft: #f2e4de;
-  --olive: #3a4f38;
-  --olive-soft: #e6ece4;
-  --rule: #d9d0bf;
-  --rule-strong: #bfb39c;
+  --bg: #f3ecdf;
+  --surface: #fbf6ec;
+  --surface-alt: #e9dfd0;
+  --ink: #241b15;
+  --ink-soft: #4e4035;
+  --ink-muted: #705e4d;
+  --terracotta: #8a3222;
+  --terracotta-dark: #6b2216;
+  --terracotta-soft: #f0dfd9;
+  --brass: #9a7127;
+  --brass-soft: #efe3c8;
+  --olive: #2f4b3c;
+  --olive-soft: #e2ebe5;
+  --rule: #d3c4aa;
+  --rule-strong: #ae9672;
+  --plinth: #2a2019;
 
   --font-serif: "Newsreader", Georgia, "Times New Roman", serif;
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -23,7 +27,7 @@
   --font-kannada-sans: "Noto Sans Kannada", "Inter", sans-serif;
 
   --container: 1120px;
-  --radius: 4px;
+  --radius: 2px;
   --transition: 220ms ease;
 }
 
@@ -1641,5 +1645,496 @@ input:focus-visible {
   .search-input {
     width: 100%;
     flex: 1 1 100%;
+  }
+}
+
+
+/* ==========================================================================
+   Temple Architecture Layer — Simple Keladi / Malnad Stone & Laterite
+   Subtle stepped plinths (adhishthana), double-moulded stone frames,
+   gopura/kalasha line crest, carved diamond frieze & granite footer base.
+   ========================================================================== */
+
+body {
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(rgba(36, 27, 21, 0.032) 0.6px, transparent 0.6px),
+    linear-gradient(180deg, rgba(154, 113, 39, 0.035) 0%, transparent 420px);
+  background-size: 22px 22px, 100% 100%;
+}
+
+/* Header — Gopura / Dwara Cornice Frieze */
+.site-header {
+  background: rgba(247, 240, 227, 0.96);
+  border-top: 4px solid var(--terracotta);
+  border-bottom: 1px solid var(--rule-strong);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 252, 245, 0.65),
+    0 2px 0 rgba(154, 113, 39, 0.22),
+    0 6px 20px rgba(36, 27, 21, 0.05);
+}
+
+.brand {
+  position: relative;
+  padding-left: 2.3rem;
+}
+
+/* Minimal inline temple kalasha / shikhara emblem */
+.brand::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 26px;
+  height: 30px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 28 32' fill='none' stroke='%238a3222' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M14 2v3'/%3E%3Ccircle cx='14' cy='6.5' r='1.7' fill='%239a7127' stroke='%239a7127'/%3E%3Cpath d='M9 11h10L14 8l-5 3Z'/%3E%3Cpath d='M6 16h16l-2-5H8l-2 5Z'/%3E%3Cpath d='M4 21h20l-1.5-5h-17L4 21Z'/%3E%3Cpath d='M7 21v7M21 21v7M3 28h22'/%3E%3Cpath d='M11.5 28v-4.2a2.5 2.5 0 0 1 5 0V28' stroke='%239a7127'/%3E%3C/svg%3E");
+}
+
+.site-nav a::after {
+  height: 2px;
+  background: linear-gradient(90deg, var(--terracotta), var(--brass));
+}
+
+.lang-switch {
+  border-color: var(--rule-strong);
+  box-shadow: inset 0 0 0 1px rgba(154, 113, 39, 0.14);
+}
+
+.lang-btn.is-active {
+  background: var(--terracotta);
+  color: var(--surface);
+}
+
+/* Hero — Symmetrical Prakara Gateway with subtle Gopura Crest */
+.hero {
+  position: relative;
+  padding: clamp(2.6rem, 5.5vw, 4.4rem) 0 clamp(2.5rem, 5vw, 3.75rem);
+  border-bottom: none;
+  background:
+    radial-gradient(ellipse 75% 55% at 50% 0%, rgba(154, 113, 39, 0.085), transparent 72%),
+    linear-gradient(180deg, rgba(251, 246, 236, 0.65) 0%, transparent 100%);
+}
+
+/* Subtle stepped stone frieze divider below hero */
+.hero::after {
+  content: "";
+  display: block;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 9px;
+  border-top: 1px solid var(--rule-strong);
+  border-bottom: 1px solid var(--rule);
+  background:
+    repeating-linear-gradient(
+      90deg,
+      transparent 0 14px,
+      rgba(154, 113, 39, 0.28) 14px 16px,
+      transparent 16px 30px
+    );
+}
+
+.hero-top {
+  max-width: 780px;
+  margin-inline: auto;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Small minimalist Keladi Vimana / Lotus Crest above hero title */
+.hero-top::before {
+  content: "";
+  display: block;
+  width: 112px;
+  height: 28px;
+  margin-bottom: 0.9rem;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 30' fill='none' stroke='%239a7127' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 21h36M80 21h36'/%3E%3Cpath d='M44 21h32' stroke='%238a3222'/%3E%3Cpath d='M60 3v3' stroke='%238a3222'/%3E%3Ccircle cx='60' cy='7.5' r='1.7' fill='%238a3222' stroke='%238a3222'/%3E%3Cpath d='M52 13h16l-8-4.5-8 4.5Z' stroke='%238a3222'/%3E%3Cpath d='M47 17.5h26l-3-4.5H50l-3 4.5Z'/%3E%3Cpath d='M44 21h32l-2-3.5H46L44 21Z'/%3E%3Cpath d='M41 21l-2.5 2.5L36 21l2.5-2.5L41 21ZM84 21l-2.5 2.5L79 21l2.5-2.5L84 21Z' fill='%239a7127' stroke='none'/%3E%3C/svg%3E");
+}
+
+.hero-kicker {
+  color: var(--brass);
+  letter-spacing: 0.14em;
+  margin-bottom: 0.75rem;
+}
+
+.hero h1 {
+  color: var(--ink);
+  letter-spacing: -0.02em;
+}
+
+.hero-kannada {
+  color: var(--terracotta);
+  margin-bottom: 1.05rem;
+}
+
+.hero-lead {
+  max-width: 66ch;
+}
+
+.hero-actions {
+  justify-content: center;
+}
+
+/* Primary & Secondary Temple Buttons */
+.btn-primary {
+  background: var(--terracotta);
+  border-color: var(--terracotta);
+  color: #fdf9f1;
+  box-shadow: inset 0 0 0 1px rgba(255, 240, 210, 0.22);
+}
+
+.btn-primary:hover {
+  background: var(--terracotta-dark);
+  border-color: var(--terracotta-dark);
+  color: #fff;
+}
+
+.btn-secondary {
+  background: var(--surface);
+  border-color: var(--rule-strong);
+  color: var(--ink);
+}
+
+.btn-secondary:hover {
+  border-color: var(--terracotta);
+  color: var(--terracotta);
+  background: var(--terracotta-soft);
+}
+
+/* Watercolor framed like a carved stone garbhagriha niche */
+.hero-figure {
+  position: relative;
+  margin-top: 2.35rem;
+  background: var(--surface);
+  border: 1px solid var(--rule-strong);
+  padding: 0.85rem;
+  box-shadow:
+    inset 0 0 0 4px var(--surface),
+    inset 0 0 0 5px rgba(154, 113, 39, 0.34),
+    0 14px 34px rgba(36, 27, 21, 0.09);
+}
+
+.hero-figure img {
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+}
+
+.hero-figure figcaption {
+  padding: 0.7rem 0.25rem 0.1rem;
+  color: var(--ink-muted);
+  border-top: 1px solid rgba(174, 150, 114, 0.45);
+  margin-top: 0.65rem;
+}
+
+/* Stepped Adhishthana (Plinth) Metadata Bar */
+.meta-strip {
+  margin-top: 2rem;
+  background: var(--surface);
+  border: 1px solid var(--rule-strong);
+  border-top: 3px double var(--brass);
+  border-bottom: 3px double var(--brass);
+  padding: 1.15rem 1.35rem;
+  box-shadow: 0 6px 18px rgba(36, 27, 21, 0.04);
+}
+
+.meta-item {
+  padding-inline: 0.5rem;
+}
+
+.meta-item + .meta-item {
+  border-left: 1px solid rgba(174, 150, 114, 0.4);
+}
+
+.meta-item dt {
+  color: var(--brass);
+  letter-spacing: 0.12em;
+}
+
+.meta-item dd {
+  color: var(--ink);
+}
+
+/* Alternating subtle stone-wash bands + carved diamond section dividers */
+.section {
+  position: relative;
+  border-top: none;
+  border-bottom: none;
+  padding: clamp(3rem, 6vw, 4.5rem) 0;
+}
+
+.section:nth-of-type(even) {
+  background: linear-gradient(180deg, rgba(233, 223, 208, 0.42) 0%, rgba(233, 223, 208, 0.22) 100%);
+}
+
+/* Minimal lotus-diamond temple frieze separating sections */
+.section::before {
+  content: "";
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(100% - 2.5rem, var(--container));
+  height: 16px;
+  background-repeat: no-repeat;
+  background-position: center top;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1120 16' preserveAspectRatio='xMidYMin slice' fill='none'%3E%3Cline x1='0' y1='8' x2='536' y2='8' stroke='%23c4b08f' stroke-width='1'/%3E%3Cline x1='584' y1='8' x2='1120' y2='8' stroke='%23c4b08f' stroke-width='1'/%3E%3Cpath d='M560 1.5L566.5 8L560 14.5L553.5 8Z' fill='%238a3222' fill-opacity='0.88'/%3E%3Cpath d='M546 8L550 4.5L554 8L550 11.5Z' stroke='%239a7127' stroke-width='1' fill='%23f3ecdf'/%3E%3Cpath d='M566 8L570 4.5L574 8L570 11.5Z' stroke='%239a7127' stroke-width='1' fill='%23f3ecdf'/%3E%3C/svg%3E");
+}
+
+#temples::before {
+  display: none;
+}
+
+.section-label {
+  color: var(--brass);
+  letter-spacing: 0.14em;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.section-label::before {
+  content: "◆";
+  font-size: 0.62em;
+  color: var(--terracotta);
+}
+
+.section h2 {
+  color: var(--ink);
+}
+
+/* Carved double-rule Mandapa cards */
+.temple-card,
+.shasana-card,
+.festivals-panel,
+.source-card,
+.places-panel,
+.archive-drawer,
+.text-panel,
+.shasana-meta-grid,
+.essay-sidebar {
+  background: var(--surface);
+  border: 1px solid var(--rule-strong);
+  box-shadow:
+    inset 0 0 0 3px var(--surface),
+    inset 0 0 0 4px rgba(154, 113, 39, 0.2),
+    0 4px 14px rgba(36, 27, 21, 0.04);
+}
+
+.temple-card,
+.festivals-panel,
+.shasana-card {
+  border-top: 2px solid var(--terracotta);
+}
+
+.temple-card:hover,
+.source-card:hover,
+.shasana-card:hover {
+  border-color: var(--brass);
+  box-shadow:
+    inset 0 0 0 3px var(--surface),
+    inset 0 0 0 4px rgba(138, 50, 34, 0.22),
+    0 10px 24px rgba(36, 27, 21, 0.08);
+}
+
+.temple-facts {
+  border-top-color: rgba(174, 150, 114, 0.55);
+  border-bottom-color: rgba(174, 150, 114, 0.55);
+}
+
+.festivals-header {
+  border-bottom-color: rgba(174, 150, 114, 0.55);
+}
+
+.festivals-grid li {
+  border-left: 2px solid var(--brass);
+}
+
+/* Tag cloud pills shaped like clean stone plaques */
+.tag-cloud li {
+  background: var(--surface-alt);
+  border: 1px solid var(--rule-strong);
+  color: var(--ink);
+}
+
+/* Historical Timeline — Pillar & Diamond Nodes */
+.timeline {
+  border-top: 1px solid var(--rule-strong);
+  position: relative;
+}
+
+.timeline-item {
+  border-bottom: 1px solid var(--rule);
+  position: relative;
+  padding-left: 1.5rem;
+}
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 2.05rem;
+  width: 9px;
+  height: 9px;
+  background: var(--terracotta);
+  transform: rotate(45deg);
+  box-shadow: 0 0 0 3px var(--brass-soft), 0 0 0 4px rgba(154, 113, 39, 0.45);
+}
+
+.timeline-era {
+  color: var(--terracotta);
+}
+
+.timeline-link-btn {
+  border-color: var(--rule-strong);
+  background: var(--surface);
+}
+
+.timeline-link-btn:hover {
+  border-color: var(--terracotta);
+  background: var(--terracotta-soft);
+  color: var(--terracotta);
+}
+
+/* Shasana excerpts like inscribed copper/stone tablets */
+.shasana-code {
+  color: var(--terracotta);
+  letter-spacing: 0.08em;
+}
+
+.shasana-date {
+  background: var(--brass-soft);
+  color: var(--terracotta-dark);
+  border: 1px solid rgba(154, 113, 39, 0.3);
+}
+
+.shasana-excerpt {
+  background: var(--surface-alt);
+  border-left: 2px solid var(--brass);
+  padding: 0.7rem 0.95rem;
+}
+
+/* Balanced Upcoming Places panel */
+.single-panel-wrap {
+  max-width: 100%;
+}
+
+.places-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 2.5rem;
+  border-top: none;
+}
+
+.places-list li {
+  border-bottom: 1px solid rgba(174, 150, 114, 0.45);
+  padding: 0.75rem 0;
+}
+
+/* Dedicated Shasana detail pages inherit the same gateway header */
+.shasana-hero {
+  background:
+    radial-gradient(ellipse 75% 60% at 50% 0%, rgba(154, 113, 39, 0.085), transparent 72%),
+    linear-gradient(180deg, rgba(251, 246, 236, 0.65) 0%, transparent 100%);
+  border-bottom: 3px double var(--rule-strong);
+}
+
+.shasana-hero .section-label {
+  display: flex;
+  margin-top: 0.25rem;
+}
+
+.note-callout {
+  background: var(--brass-soft);
+  border-left: 3px solid var(--brass);
+}
+
+.source-list-panel {
+  background: var(--surface-alt);
+  border: 1px solid var(--rule-strong);
+  box-shadow:
+    inset 0 0 0 3px var(--surface-alt),
+    inset 0 0 0 4px rgba(154, 113, 39, 0.22);
+}
+
+/* Filter buttons */
+.filter-btn.is-active {
+  background: var(--terracotta);
+  border-color: var(--terracotta);
+  color: var(--surface);
+}
+
+/* Footer — Dark Carved Granite & Teak Base Plinth */
+.site-footer {
+  background: var(--plinth);
+  color: #e6dac5;
+  border-top: 3px solid var(--brass);
+  box-shadow: inset 0 4px 0 var(--terracotta);
+  padding: 2.6rem 0;
+}
+
+.footer-title {
+  color: #fbf4e6;
+}
+
+.site-footer p {
+  color: #cbbba0 !important;
+}
+
+.footer-links a {
+  color: #e4c98e;
+}
+
+.footer-links a:hover {
+  color: #fff5df;
+}
+
+/* Responsive adjustments for temple plinth */
+@media (max-width: 900px) {
+  .meta-item + .meta-item {
+    border-left: none;
+    padding-left: 0;
+  }
+
+  .meta-item {
+    padding-inline: 0;
+  }
+}
+
+@media (max-width: 720px) {
+  .hero-figure {
+    padding: 0.48rem;
+    box-shadow:
+      inset 0 0 0 2px var(--surface),
+      inset 0 0 0 3px rgba(154, 113, 39, 0.3),
+      0 8px 20px rgba(36, 27, 21, 0.08);
+  }
+
+  .brand {
+    padding-left: 2rem;
+  }
+
+  .brand::before {
+    width: 22px;
+    height: 26px;
+  }
+
+  .timeline-item {
+    padding-left: 1.3rem;
+  }
+
+  .places-list {
+    grid-template-columns: 1fr;
   }
 }
