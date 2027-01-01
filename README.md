@@ -19,6 +19,8 @@ SadashivapuraAgrahara/
 ├── styles.css                           # Editorial archive design system (Vanilla CSS)
 ├── script.js                            # Bilingual EN/KN switcher, filtering, citations
 ├── .nojekyll                            # Serves static files directly on GitHub Pages
+├── robots.txt                           # Search engine crawler instructions
+├── sitemap.xml                          # Sitemap for Google Search Console / Bing
 ├── shasanas/                            # Dedicated bilingual shasana pages (Tl. 5, 18, 19, 93)
 │   ├── shasana.js
 │   ├── tl-5.html
@@ -50,7 +52,7 @@ The site is published via **GitHub Pages** from branch `main` (`/ (root)`) at:
 
 - Keep your domain at your registrar (e.g. Cloudflare, Porkbun, Namecheap) and add the `A`/`CNAME` DNS records pointing to GitHub Pages.
 - Enter your custom domain under **Settings → Pages → Custom domain** (which creates a `CNAME` file).
-- Because all links and assets use **relative paths**, nothing in the HTML/CSS/JS needs to be rewritten—and switching to another host (Cloudflare Pages, Netlify, Vercel) later only requires connecting this same repo and updating DNS.
+- Because all in-page links and assets use **relative paths**, nothing in the layout/content needs to be rewritten—just replace `https://sanathbhatsm.github.io/SadashivapuraAgrahara/` in `robots.txt`, `sitemap.xml`, and the `<head>` canonical / Open Graph / JSON-LD tags with your new domain.
 
 ---
 
