@@ -398,6 +398,13 @@
     const dict = currentLang === "kn" ? KANNADA : ENGLISH;
 
     document.documentElement.lang = currentLang;
+    if (currentLang === "kn") {
+      document.documentElement.setAttribute("translate", "no");
+      document.documentElement.classList.add("notranslate");
+    } else {
+      document.documentElement.removeAttribute("translate");
+      document.documentElement.classList.remove("notranslate");
+    }
     if (dict.pageTitle) document.title = dict.pageTitle;
 
     textNodes.forEach((el) => {

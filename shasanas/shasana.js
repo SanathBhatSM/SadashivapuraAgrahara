@@ -15,6 +15,13 @@
   function setLanguage(lang) {
     currentLang = lang === "kn" ? "kn" : "en";
     document.documentElement.lang = currentLang;
+    if (currentLang === "kn") {
+      document.documentElement.setAttribute("translate", "no");
+      document.documentElement.classList.add("notranslate");
+    } else {
+      document.documentElement.removeAttribute("translate");
+      document.documentElement.classList.remove("notranslate");
+    }
     if (pageTitleEl) pageTitleEl.textContent = currentLang === "kn" ? knTitle : enTitle;
 
     textNodes.forEach((el) => {
