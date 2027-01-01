@@ -10,8 +10,8 @@
 
 Thirthahalli was historically celebrated as a **region of 60 agraharas**—ancient centers of learning and dharma where Vedic chanting, music, *tarka* (logic), *smriti*, *purana*, *kavya* (poetry), *vyakarana* (grammar), and *mimamsa* were taught daily. Under the **Keladi kings**, **Sadashivapura Agrahara** near Agalabagilu served as the central hub—called the ***Yajamana Agrahara*** (chief agrahara) in Keladi inscriptions.
 
-- **Established:** Recorded as **1545 CE** during the Vijayanagara reign of **Sadashivaraya**, through **Keladi Sadashiva Nayaka** and his minister (*pradhana*) **Madappayya** (per *EC VIII, Tl. 5*).
-- **Setting:** Built **east of the Virupasamudra tank of Araga, on the banks of the Kushavati river**.
+- **Established:** Recorded as **1545 CE** during the Vijayanagara reign of **Sadashivaraya**, through **Keladi Sadashiva Nayaka** and his **Pradhana Manthri Madappayya** (per *EC VIII, Tl. 5*).
+- **Setting:** Built **east of the Virupasamudra (Now called as Hirekere) tank of Araga, on the banks of the Kushavati river**.
 - **Community:** Once home to **200–300 Brahmin families**, plus service holders including the *senabhova* (accountant), *talavara* (watchman), *parikara jana* (attendants), washermen, and barbers.
 - **Temples & Deities:** Inscriptions and local records mention **Sadashiva, Janardhana, Narayana, Raghava, Durga, Vinayaka, Hanuman, Suryanarayana, Shanmukha, and Lakshmi Narasimha**—with local tradition remembering **more than 20 temples** and a **Sandhyamantapa** (1577 CE).
 - **Festivals & Rituals:** During **Dhanurmasa** and appointed times—special rituals including *ennemajjana* (oil-anointing), *Kartika puja / Kartika Deepotsava*, *Mahanavami* feasts, *Devi Mahatme* recitations, and *Rudrabhisheka*.
@@ -30,11 +30,11 @@ Thirthahalli was historically celebrated as a **region of 60 agraharas**—ancie
 
 ## 3. Published Inscriptions (*Epigraphia Carnatica Vol. VIII*)
 
-See [`inscriptions-log.md`](inscriptions-log.md) for full decoded summaries of:
-- **`EC VIII, Tl. 5`** (1573 / 1577 CE, Nagari copper plates)
-- **`EC VIII, Tl. 18`** (~1570 CE, Nagari stone at Agalabagilu in front of the Sadashiva temple)
-- **`EC VIII, Tl. 19`** (1573 CE front / 1577 CE reverse, stone in front of the same temple)
-- **`EC VIII, Tl. 93`** (1707 CE, Keladi Basavappa Nayaka copper plate referring to an *uttār* of Sadashivapura Agrahara)
+See [`inscriptions-log.md`](inscriptions-log.md) and the dedicated bilingual web pages under [`../shasanas/`](../shasanas/) for full texts, translations, and sources:
+- **`EC VIII, Tl. 5`** (1573 / 1577 CE, Nagari copper plates) — [`tl-5.html`](../shasanas/tl-5.html)
+- **`EC VIII, Tl. 18`** (~1570 CE, Nagari stone at Agalabagilu in front of the Sadashiva temple) — [`tl-18.html`](../shasanas/tl-18.html)
+- **`EC VIII, Tl. 19`** (1573 CE front / 1577 CE reverse, stone in front of the same temple) — [`tl-19.html`](../shasanas/tl-19.html)
+- **`EC VIII, Tl. 93`** (1707 CE, Keladi Basavappa Nayaka copper plate referring to an *uttār* of Sadashivapura Agrahara) — [`tl-93.html`](../shasanas/tl-93.html)
 
 ---
 
