@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sanathbhatsm.github.io/SadashivapuraAgrahara/sitemap.xml
