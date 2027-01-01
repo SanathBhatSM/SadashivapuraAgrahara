@@ -13,9 +13,19 @@ Thirthahalli was historically celebrated as a **region of 60 agraharas**—ancie
 - **Established:** Recorded as **1545 CE** during the Vijayanagara reign of **Sadashivaraya**, through **Keladi Sadashiva Nayaka** and his **Pradhana Manthri Madappayya** (per *EC VIII, Tl. 5*).
 - **Setting:** Built **east of the Virupasamudra (Now called as Hirekere) tank of Araga, on the banks of the Kushavati river**.
 - **Community:** Once home to **200–300 Brahmin families**, plus service holders including the *senabhova* (accountant), *talavara* (watchman), *parikara jana* (attendants), washermen, and barbers.
-- **Temples & Deities:** Inscriptions and local records mention **Sadashiva, Janardhana, Narayana, Raghava, Durga, Vinayaka, Hanuman, Suryanarayana, Shanmukha, and Lakshmi Narasimha**—with local tradition remembering **more than 20 temples** and a **Sandhyamantapa** (1577 CE).
-- **Festivals & Rituals:** During **Dhanurmasa** and appointed times—special rituals including *ennemajjana* (oil-anointing), *Kartika puja / Kartika Deepotsava*, *Mahanavami* feasts, *Devi Mahatme* recitations, and *Rudrabhisheka*.
-- **Later History:** After Brahmin families migrated away, the agrahara fell into partial ruin—foundations of old houses, ruined shrines, and buried idols remain visible. Today, villagers and returning descendants maintain daily worship, *Kartika Deepotsava*, and ongoing restoration.
+- **Temples & Deities:** Inscriptions and local traditions record **Sadashiva, Janardhana, Ashwathanarayana, Raghava, Durgaparameshwari (Mahisha Mardini), Vinayaka, Hanumantha, Suryanarayana, Shanmukha, Lakshmi Narasimha, Bindhumadhava, Phani Bhushana, and Naga**—with local tradition remembering **more than 20 temples** and a **Sandhyamantapa** (1577 CE).
+- **2017 Punarpratishtapana:** In **2017**, *Asthabandha Samyojana Poorvaka Punarpratishtapana* and *Brahmakalashabhisheka* were performed for **Sri Samba Sadashiva, Sri Durgaparameshwari, Sri Shanmukha, and Naga**.
+- **Current Daily Worship & Annual Festivals:**
+  - *Nithya Pooja* (daily worship) at Sri Samba Sadashiva, Sri Durgaparameshwari, Sri Shanmukha, and the other temples.
+  - **Every Amavasye & Shravana Masa:** Daily *Rudrabhisheka* for Sri Samba Sadashiva.
+  - **Bhadrapada Masa:** *Ganesha Chaturthi* celebration.
+  - **Sharannavaratri Utsava (Dasara):** *Nithya Parayana*, *Anna Prasada Viniyoga*, *Durgashtami*, *Mahanavami*, and *Deepotsava* on *Vijayadashami*.
+  - **Kartika Masa:** *Kartika Deepotsava* and daily *Rudrabhisheka* at Sri Samba Sadashiva Devasthana.
+  - **Margashira Masa Pournami:** *Ranga Pooje*.
+  - **Mahashivaratri:** *Mahashivaratri Acharane* and *Pallakki Rajabeedi Utsava* of Lord Sadashiva Deva.
+  - **Annual Yakshagana:** Performed once a year; special poojas on every festival occasion.
+- **Historical Observances:** Historically during *Dhanurmasa* and appointed times, special rituals including *ennemajjana* (oil-anointing), *Kartika puja / Deepotsava*, *Mahanavami* feasts, *Devi Mahatme* recitations, and *Rudrabhisheka* were conducted.
+- **Later History:** After Brahmin families migrated away, the agrahara fell into partial ruin—foundations of old houses, ruined shrines, and buried idols remain visible. Through the efforts of descendants (*vamshastharu*), villagers (*gramastharu*), priests (*archakaru*), and devotees (*bhaktharu*), renovations, daily worship, and annual festivals continue today.
 
 ---
 
