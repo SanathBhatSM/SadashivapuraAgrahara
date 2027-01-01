@@ -2013,10 +2013,33 @@ body {
   letter-spacing: 0.08em;
 }
 
+.shasana-date {
+  background: var(--brass-soft);
+  color: var(--terracotta-dark);
+  border: 1px solid rgba(154, 113, 39, 0.3);
+}
+
 .shasana-excerpt {
   background: var(--surface-alt);
   border-left: 2px solid var(--brass);
   padding: 0.7rem 0.95rem;
+}
+
+/* Balanced Upcoming Places panel */
+.single-panel-wrap {
+  max-width: 100%;
+}
+
+.places-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 2.5rem;
+  border-top: none;
+}
+
+.places-list li {
+  border-bottom: 1px solid rgba(174, 150, 114, 0.45);
+  padding: 0.75rem 0;
 }
 
 /* Dedicated Shasana detail pages inherit the same gateway header */
@@ -2025,6 +2048,11 @@ body {
     radial-gradient(ellipse 75% 60% at 50% 0%, rgba(154, 113, 39, 0.085), transparent 72%),
     linear-gradient(180deg, rgba(251, 246, 236, 0.65) 0%, transparent 100%);
   border-bottom: 3px double var(--rule-strong);
+}
+
+.shasana-hero .section-label {
+  display: flex;
+  margin-top: 0.25rem;
 }
 
 .note-callout {
@@ -2104,5 +2132,9 @@ body {
 
   .timeline-item {
     padding-left: 1.3rem;
+  }
+
+  .places-list {
+    grid-template-columns: 1fr;
   }
 }
