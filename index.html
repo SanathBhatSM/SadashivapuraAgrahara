@@ -3,6 +3,16 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google" content="notranslate" />
+  <script>
+    try {
+      if (localStorage.getItem("sa_lang") === "kn") {
+        document.documentElement.lang = "kn";
+        document.documentElement.setAttribute("translate", "no");
+        document.documentElement.classList.add("notranslate");
+      }
+    } catch (_) {}
+  </script>
   <title>Sadashivapura Agrahara — Heritage &amp; History</title>
   <meta
     name="description"
@@ -34,7 +44,7 @@
           <a href="#upcoming" data-i18n="navNotes">Upcoming</a>
         </nav>
 
-        <div class="lang-switch" role="group" aria-label="Language switcher">
+        <div class="lang-switch notranslate" translate="no" role="group" aria-label="Language switcher">
           <button
             type="button"
             class="lang-btn is-active"
@@ -80,7 +90,7 @@
             <span data-i18n="heroKicker2">Agalabagilu · 577414</span>
           </p>
           <h1 data-i18n="heroTitle">Sadashivapura Agrahara</h1>
-          <p class="hero-kannada" data-i18n="heroSubtitle">ಸದಾಶಿವಪುರ ಅಗ್ರಹಾರ · ಯಜಮಾನ ಅಗ್ರಹಾರ · ಆರಗ</p>
+          <p class="hero-kannada notranslate" lang="kn" translate="no" data-i18n="heroSubtitle">ಸದಾಶಿವಪುರ ಅಗ್ರಹಾರ · ಯಜಮಾನ ಅಗ್ರಹಾರ · ಆರಗ</p>
           <p class="hero-lead" data-i18n="heroLead">
             Known in Keladi inscriptions as the Yajamana Agrahara — the chief agrahara among the
             sixty agraharas of Thirthahalli. Established in 1545 CE east of the Virupasamudra (Now called as Hirekere) tank
@@ -149,7 +159,7 @@
           <article class="temple-card">
             <div class="temple-card-top">
               <h3 data-i18n="temple1Title">Sri Samba Sadashiva Devasthana</h3>
-              <p class="temple-native" data-i18n="temple1Sub">ಶ್ರೀ ಸಾಂಬಸದಾಶಿವ ದೇವಸ್ಥಾನ</p>
+              <p class="temple-native notranslate" lang="kn" translate="no" data-i18n="temple1Sub">ಶ್ರೀ ಸಾಂಬಸದಾಶಿವ ದೇವಸ್ಥಾನ</p>
             </div>
 
             <dl class="temple-facts">
@@ -200,7 +210,7 @@
           <article class="temple-card">
             <div class="temple-card-top">
               <h3 data-i18n="temple2Title">Sri Durgaparameshwari Devasthana</h3>
-              <p class="temple-native" data-i18n="temple2Sub">ಶ್ರೀ ದುರ್ಗಾಪರಮೇಶ್ವರಿ ದೇವಸ್ಥಾನ</p>
+              <p class="temple-native notranslate" lang="kn" translate="no" data-i18n="temple2Sub">ಶ್ರೀ ದುರ್ಗಾಪರಮೇಶ್ವರಿ ದೇವಸ್ಥಾನ</p>
             </div>
 
             <dl class="temple-facts">
@@ -1255,6 +1265,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=4"></script>
+  <script src="script.js?v=5"></script>
 </body>
 </html>
