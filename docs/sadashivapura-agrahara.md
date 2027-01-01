@@ -14,7 +14,7 @@ Thirthahalli was historically celebrated as a **region of 60 agraharas**—ancie
 - **Setting:** Built **east of the Virupasamudra tank of Araga, on the banks of the Kushavati river**.
 - **Community:** Once home to **200–300 Brahmin families**, plus service holders including the *senabhova* (accountant), *talavara* (watchman), *parikara jana* (attendants), washermen, and barbers.
 - **Temples & Deities:** Inscriptions and local records mention **Sadashiva, Janardhana, Narayana, Raghava, Durga, Vinayaka, Hanuman, Suryanarayana, Shanmukha, and Lakshmi Narasimha**—with local tradition remembering **more than 20 temples** and a **Sandhyamantapa** (1577 CE).
-- **Festivals & Rituals:** *Ennemajjana* (oil-anointing), *Kartika puja / Kartika Deepotsava*, *Mahanavami* feasts, *Devi Mahatme* recitations, and *Rudrabhisheka*.
+- **Festivals & Rituals:** During **Dhanurmasa** and appointed times—special rituals including *ennemajjana* (oil-anointing), *Kartika puja / Kartika Deepotsava*, *Mahanavami* feasts, *Devi Mahatme* recitations, and *Rudrabhisheka*.
 - **Later History:** After Brahmin families migrated away, the agrahara fell into partial ruin—foundations of old houses, ruined shrines, and buried idols remain visible. Today, villagers and returning descendants maintain daily worship, *Kartika Deepotsava*, and ongoing restoration.
 
 ---
