@@ -1326,18 +1326,201 @@ input:focus-visible {
   max-width: 640px;
 }
 
+/* Timeline Shasana Buttons */
+.timeline-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.85rem;
+}
+
+.timeline-link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  padding: 0.3rem 0.68rem;
+  border: 1px solid var(--rule-strong);
+  border-radius: 2px;
+  background: var(--surface);
+  color: var(--ink);
+  transition: border-color var(--transition), background var(--transition), color var(--transition);
+}
+
+.timeline-link-btn:hover {
+  border-color: var(--terracotta);
+  background: var(--terracotta-soft);
+  color: var(--terracotta);
+}
+
+.shasana-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem 1rem;
+  width: 100%;
+}
+
+/* Dedicated Shasana Detail Pages */
+.shasana-hero {
+  padding: clamp(2.4rem, 5vw, 3.75rem) 0 clamp(2rem, 4vw, 2.75rem);
+  border-bottom: 1px solid var(--rule);
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.84rem;
+  font-weight: 500;
+  color: var(--ink-soft);
+  margin-bottom: 1.35rem;
+}
+
+.back-link:hover {
+  color: var(--terracotta);
+}
+
+.shasana-hero h1 {
+  font-family: var(--font-serif);
+  font-weight: 500;
+  font-size: clamp(2rem, 4.2vw, 3.1rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.55rem;
+}
+
+.shasana-subtitle {
+  font-size: clamp(1rem, 1.5vw, 1.15rem);
+  color: var(--ink-soft);
+  max-width: 66ch;
+  margin: 0 0 1.65rem;
+}
+
+.shasana-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem 1.75rem;
+  padding: 1.35rem 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  margin: 0;
+}
+
+.shasana-meta-grid dt {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--ink-muted);
+  margin-bottom: 0.2rem;
+}
+
+.shasana-meta-grid dd {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--ink);
+}
+
+.text-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.text-panel {
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  padding: 1.65rem 1.75rem;
+}
+
+.text-panel h3 {
+  font-family: var(--font-serif);
+  font-size: 1.22rem;
+  font-weight: 500;
+  margin: 0 0 0.3rem;
+}
+
+.text-panel-sub {
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--ink-muted);
+  margin: 0 0 1rem;
+}
+
+.inscription-block {
+  margin: 0;
+  font-size: 0.93rem;
+  line-height: 1.8;
+  color: var(--ink);
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.inscription-block.kn {
+  font-family: var(--font-kannada);
+  font-size: 0.98rem;
+  line-height: 1.95;
+}
+
+.inscription-block.translit {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.82rem;
+  line-height: 1.75;
+  color: var(--ink-soft);
+}
+
+.source-list-panel {
+  background: var(--surface-alt);
+  border: 1px solid var(--rule);
+  padding: 1.5rem 1.75rem;
+}
+
+.source-list-panel ul {
+  margin: 0.65rem 0 0;
+  padding-left: 1.2rem;
+  color: var(--ink-soft);
+  font-size: 0.92rem;
+}
+
+.source-list-panel li + li {
+  margin-top: 0.5rem;
+}
+
+.shasana-pager {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--rule);
+}
+
+.note-callout {
+  margin-top: 1.15rem;
+  padding: 0.95rem 1.15rem;
+  background: var(--surface-alt);
+  border-left: 2px solid var(--olive);
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+}
+
 /* ==========================================================================
    Responsive
    ========================================================================== */
 
 @media (max-width: 900px) {
-  .meta-strip {
+  .meta-strip,
+  .shasana-meta-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .two-col,
   .history-essay,
   .shasana-grid,
+  .text-columns,
   .temples-grid,
   .sources-grid,
   .inscription-grid,
